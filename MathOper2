@@ -1,0 +1,31 @@
+import java.util.*;
+
+class MathOper2 {
+static Scanner hana = new Scanner(System.in);
+public static void main (String[]Hans) {
+ int N1 = 0;
+ int N2 = 0;
+
+System.out.print("Enter first number:");
+N1 = hana.nextInt();
+System.out.print("Enter second number:");
+N2 = hana.nextInt();
+
+
+
+ int sum, diff, prod, quot, rem;
+
+ sum = N1 + N2;
+ System.out.println("Sum = " + sum);
+ diff = N1 - N2;
+ System.out.println("Difference = " + diff);
+ prod = N1 * N2;
+ System.out.println("Product = " + prod);
+ quot = N1 / N2;
+ System.out.println("Quotient = " + quot);
+ rem = N1 % N2;
+ System.out.println("Remainder = " + rem);
+
+
+}
+}
